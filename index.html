@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DalaG — Kano State</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="game">
+      <div id="backdrop">
+        <div class="cloud c1">☁️</div>
+        <div class="cloud c2">☁️</div>
+        <div class="sun">🌞</div>
+        <div class="wall"></div>
+      </div>
+
+      <div id="track">
+        <div class="lane-line" style="--i: 1"></div>
+        <div class="lane-line" style="--i: 2"></div>
+        <div id="entities"></div>
+        <div id="player" class="lane-0"><span class="rider">🐎</span><span class="cape"></span></div>
+        <div id="ground"></div>
+      </div>
+
+      <header id="hud">
+        <div class="hud-box">SCORE <b id="score">0</b></div>
+        <div class="hud-box">BEST <b id="best">0</b></div>
+      </header>
+
+      <div id="controls">
+        <button class="ctrl" data-dir="-1" aria-label="Left">◀</button>
+        <button class="ctrl" data-dir="1" aria-label="Right">▶</button>
+      </div>
+
+      <section id="screen-menu" class="screen">
+        <div class="panel">
+          <h1>DALA<span>G</span></h1>
+          <p class="tag">🐎 A Kano State runaway 🌰</p>
+          <p class="hint">Dodge the carts &amp; gates. Grab groundnuts.<br />
+            Keys <kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd> — or swipe.</p>
+          <button id="btn-start" class="btn">START RIDE</button>
+        </div>
+      </section>
+
+      <section id="screen-over" class="screen hidden">
+        <div class="panel">
+          <h2>WIPEOUT!</h2>
+          <p class="stats">Score <b id="final-score">0</b> &nbsp;·&nbsp; Best <b id="final-best">0</b></p>
+          <p class="fact" id="fact"></p>
+          <button id="btn-restart" class="btn">RIDE AGAIN</button>
+        </div>
+      </section>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
