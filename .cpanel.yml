@@ -1,7 +1,7 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/kflashco/public_html/
+    - export DEPLOYPATH=/home/kflashco/repositories/
     - /bin/cp index.html $DEPLOYPATH
     - /bin/cp style.css $DEPLOYPATH
     - /bin/cp game.js $DEPLOYPATH
